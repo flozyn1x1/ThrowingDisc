@@ -1,0 +1,13 @@
+# Must match the objective used by the ThrowingDisc datapack.
+scoreboard-objective: "td.cd"
+
+# All five disc item materials. The plugin applies the same cooldown to all of them.
+materials:
+  - MUSIC_DISC_BLOCKS
+  - MUSIC_DISC_STRAD
+  - MUSIC_DISC_13
+  - MUSIC_DISC_WAIT
+  - MUSIC_DISC_PIGSTEP
+
+# Poll the datapack scoreboard every server tick.
+check-interval-ticks: 1

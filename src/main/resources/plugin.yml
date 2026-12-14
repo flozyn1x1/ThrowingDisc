@@ -1,0 +1,6 @@
+name: ThrowingDiscCooldown
+version: 1.0.0
+main: com.aethercraft.throwingdisccooldown.ThrowingDiscCooldownPlugin
+api-version: '26.3'
+author: AetherCraft
+description: Shows the shared throwing-disc cooldown as the vanilla item cooldown overlay.
